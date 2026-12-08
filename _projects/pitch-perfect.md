@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: Pitch Perfect — Boeing 737-800 Pitch Dynamics

@@ -1,11 +1,14 @@
 ---
-layout: default
+layout: project
 title: Leaf Blower Fluid Mechanical Dissection
+order: 6
+stat: Teardown
+stat_label: axial-flow leaf blower
+summary: Took apart an axial-flow blower and mapped how air moves through it.
+context: MAE 3230 Fluid Mechanics, Cornell
+role: Scaled internal drawing and streamline analysis
+tools: Fluid mechanics, technical drawing
 ---
-
-# Leaf Blower — Fluid Mechanical Dissection (FMD)
-
-**Course:** MAE 3230 — Fluid Mechanics
 
 ## Project Overview
 

@@ -1,15 +1,13 @@
 ---
 layout: default
 ---
-
+<article class="project">
 <h1>{{ page.title }}</h1>
-
-<p><img src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}" class="project-image" /></p>
-
+<div class="facts">
+{% if page.context %}<p><strong>Where:</strong> {{ page.context }}</p>{% endif %}
+{% if page.role %}<p><strong>My role:</strong> {{ page.role }}</p>{% endif %}
+{% if page.tools %}<p><strong>Tools and skills:</strong> {{ page.tools }}</p>{% endif %}
+</div>
 {{ content }}
-
-<p><strong>Technologies Used</strong>: {{ page.technologies | join: ", " }}</p>
-
-<a href={{ "/projects/" | relative_url }} class="back-arrow">
-    <i class="bi bi-arrow-left-circle-fill"></i> Back to Projects
-</a>
+<p><a href="{{ "/projects/" | relative_url }}">&larr; All projects</a></p>
+</article>

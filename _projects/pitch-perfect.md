@@ -1,16 +1,15 @@
 ---
-layout: default
-title: Pitch Perfect — Boeing 737-800 Pitch Dynamics
+layout: project
+title: "Pitch Perfect: Boeing 737-800 Pitch Dynamics"
+order: 4
 permalink: /projects/pitch-perfect/
 image: /assets/images/pitch-perfect-response.svg
+image_class: fit
+summary: Derived a four-state flight dynamics model and compared it with published NASA data.
+context: MAE 3260 System Dynamics, Cornell, Fall 2026
+role: Longitudinal dynamics modeling and validation
+tools: MATLAB, state-space modeling, control systems
 ---
-
-# Pitch Perfect: Boeing 737-800 Pitch Dynamics and Feedback Control
-
-**Course:** MAE 3260 — System Dynamics  
-**Semester:** Fall 2026  
-**My Role:** Longitudinal Dynamics Modeling and Validation  
-**Tools:** MATLAB, State-Space Modeling, Control Systems
 
 ## Project Overview
 

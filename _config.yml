@@ -12,7 +12,8 @@ title                    : Lisa Chen
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : Lisa Chen
-description              : Lisa Chen - Projects and CV 
+description              : Lisa Chen, mechanical engineering student at Cornell. Aircraft and spacecraft hardware projects.
+email                    : lisachen.mae@gmail.com
 baseurl                  : "/engineering-portfolio-" # Set this to your repo name 
 
 # Theme and Style

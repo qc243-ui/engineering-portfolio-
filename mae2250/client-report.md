@@ -213,15 +213,15 @@ SLFs are attracted using tree-of-heaven sap. Once inside, they pass through a fu
 ### CAD Design
 
 <div class="image-row">
-  <img src="/assets/images/slf-cad-funnel.png" alt="Funnel CAD">
-  <img src="/assets/images/slf-cad-container.png" alt="Container CAD">
+  <img src="{{ "/assets/images/slf-cad-funnel.png" | relative_url }}" alt="Funnel CAD">
+  <img src="{{ "/assets/images/slf-cad-container.png" | relative_url }}" alt="Container CAD">
 </div>
 
 ### Physical Prototype
 
 <div class="image-row">
-  <img src="/assets/images/slf-prototype1.jpg" alt="Funnel Prototype">
-  <img src="/assets/images/slf-prototype2.png" alt="Assembled System">
+  <img src="{{ "/assets/images/slf-prototype1.jpg" | relative_url }}" alt="Funnel Prototype">
+  <img src="{{ "/assets/images/slf-prototype2.png" | relative_url }}" alt="Assembled System">
 </div>
 
 </div>
@@ -336,4 +336,4 @@ With these improvements, the system could be scaled for practical vineyard use.
 
 </div>
 
-[← Back to Project Overview](https://cornell-mae-ug.github.io/sp26-portfolio-qc243-ui/projects/mae2250/)
+[← Back to Project Overview]({{ "/projects/mae2250/" | relative_url }})

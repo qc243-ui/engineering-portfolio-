@@ -173,8 +173,8 @@ The system integrates four main subsystems:
 ### CAD Models
 
 <div class="image-row">
-  <img src="/assets/images/slf-initial-cad.png">
-  <img src="/assets/images/slf-initial-section-analysis.jpg">
+  <img src="{{ "/assets/images/slf-initial-cad.png" | relative_url }}" alt="Initial CAD model">
+  <img src="{{ "/assets/images/slf-initial-section-analysis.jpg" | relative_url }}" alt="Section view of the initial CAD">
 
 </div>
 
@@ -202,7 +202,7 @@ The system integrates four main subsystems:
 
 ### Funnel Mechanism
 
-<img src="/assets/images/slf-funnel-sketch.png" alt="Funnel Sketch">
+<img src="{{ "/assets/images/slf-funnel-sketch.png" | relative_url }}" alt="Funnel Sketch">
 
 - **Function:** One-way entry system preventing escape  
 - **Materials:** Wire ring, wood flaps, rubber bands/string  
@@ -215,7 +215,7 @@ The system integrates four main subsystems:
 
 ### Extendable Pole
 
-<img src="/assets/images/slf-system-sketch.jpg" alt="Pole Sketch">
+<img src="{{ "/assets/images/slf-system-sketch.jpg" | relative_url }}" alt="Pole Sketch">
 
 - **Function:** Adjustable mounting system for height positioning  
 - **Material:** Wood + cylindrical rods  
@@ -328,4 +328,4 @@ The prototype is considered successful if:
 
 </div>
 
-[← Back to Project Overview](https://cornell-mae-ug.github.io/sp26-portfolio-qc243-ui/projects/mae2250/)
+[← Back to Project Overview]({{ "/projects/mae2250/" | relative_url }})

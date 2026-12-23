@@ -1,0 +1,54 @@
+/* Site-wide styles. Plain CSS: edit and commit, no build step needed. */
+:root {
+  --bg: #fff7fa; --panel: #fff0f5; --card: #ffe8ef; --line: #f0b8ca;
+  --rose: #a84a6a; --plum: #8a3d5d; --ink: #3b2430;
+}
+body {
+  background: var(--bg); color: var(--ink); line-height: 1.7; font-size: 1.05rem;
+  font-family: "Times New Roman", Times, serif;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+.site-header { background: #ffdce8; border-bottom: 1px solid var(--line); }
+.site-header .navbar-brand { color: var(--ink); font-weight: 700; font-size: 1.4rem; }
+.site-header .nav-link { color: var(--ink); font-weight: 600; }
+.site-header .nav-link:hover, .site-header .nav-link.active { color: var(--plum); text-decoration: underline; text-underline-offset: 5px; }
+.site-main { width: 100%; max-width: 1080px; margin: 0 auto; padding: 2.5rem 1.25rem; flex: 1; }
+.site-footer { background: #ffdce8; border-top: 1px solid var(--line); text-align: center; padding: 1.25rem; }
+.site-footer a, .project a { color: var(--plum); }
+
+/* Home */
+.intro { background: var(--panel); border-radius: 20px; padding: 2.5rem; display: flex; gap: 2.5rem; align-items: center; flex-wrap: wrap; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+.intro img { width: 280px; height: 320px; object-fit: cover; object-position: top; border-radius: 18px; }
+.intro-text { flex: 1; min-width: 270px; }
+.intro h1 { color: var(--rose); font-size: 3rem; margin-bottom: .25rem; }
+.tagline { font-size: 1.25rem; color: var(--plum); font-weight: 700; }
+.button { display: inline-block; margin: .5rem .6rem 0 0; padding: .6rem 1.1rem; background: #f5cad8; color: #6f2c48; border-radius: 10px; text-decoration: none; font-weight: 700; }
+.button:hover { background: #efb7ca; color: #6f2c48; }
+.section-title { color: var(--rose); margin: 3rem 0 1.25rem; }
+
+/* Project cards */
+.project-grid-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.75rem; }
+.card-link { background: var(--card); border-radius: 18px; overflow: hidden; text-decoration: none; color: var(--ink); box-shadow: 0 4px 14px rgba(0,0,0,.08); transition: transform .2s ease; }
+.card-link:hover { transform: translateY(-4px); color: var(--ink); }
+.card-link img, .card-stat { width: 100%; height: 200px; display: block; }
+.card-link img { object-fit: cover; background: #fff; }
+.card-link img.fit { object-fit: contain; padding: .5rem; }
+.card-stat { background: linear-gradient(135deg, #8a3d5d, #c9708f); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 1rem; }
+.card-stat strong { font-size: 2.8rem; line-height: 1.1; }
+.card-body-text { padding: 1.1rem 1.25rem 1.3rem; }
+.card-body-text h3 { color: var(--plum); font-size: 1.3rem; font-weight: 700; }
+.card-body-text p { margin: 0; font-size: 1rem; }
+
+/* Project pages */
+.project { max-width: 860px; margin: 0 auto; }
+.project h1 { color: var(--rose); font-size: 2.6rem; }
+.project h2 { color: var(--rose); margin-top: 2.25rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+.project h3 { color: var(--plum); font-size: 1.35rem; margin-top: 1.5rem; }
+.project img { max-width: 100%; }
+.project table { display: block; overflow-x: auto; margin: 1rem 0; border-collapse: collapse; }
+.project th, .project td { border: 1px solid var(--line); padding: .5rem .8rem; }
+.project th { background: var(--card); }
+.facts { background: var(--panel); border-radius: 14px; padding: 1.1rem 1.4rem; margin: 1.25rem 0; }
+.facts p { margin: 0 0 .3rem; }
+.photo-row { display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap; margin: 2rem 0; }
+.photo-row img { height: 300px; max-width: 100%; border-radius: 12px; object-fit: contain; background: #fff; }

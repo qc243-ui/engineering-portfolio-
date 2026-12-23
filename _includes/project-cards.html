@@ -1,0 +1,9 @@
+<div class="project-grid-list">
+{% assign sorted = site.projects | sort: "order" %}
+{% for project in sorted %}
+<a class="card-link" href="{{ project.url | relative_url }}">
+{% if project.image %}<img src="{{ project.image | relative_url }}" alt="" class="{{ project.image_class }}">{% else %}<div class="card-stat"><strong>{{ project.stat }}</strong><span>{{ project.stat_label }}</span></div>{% endif %}
+<div class="card-body-text"><h3>{{ project.title }}</h3><p>{{ project.summary }}</p></div>
+</a>
+{% endfor %}
+</div>
